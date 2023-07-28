@@ -12,12 +12,13 @@
 <img width="50%" height="auto" src="https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/1.jpg">
 
 2. Click “Copy my signature” button
-<img width="50%" height="auto" src="https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/1.jpg">
-
+<img width="30%" height="auto" src="https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/2.jpg">
 
 3. For copy signature to QQ mail. Hold “Ctrl” and Click “QQ version activated” button
+<img width="30%" height="auto" src="https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/3.jpg">
 
-1. Log in to your yucolab email. htps://mail.google.com
+### Set up your email signature
+1. Log in to your [yucolab email](htps://mail.google.com).
 
 2. When you were logged in to your email, click the settings button on the right top corner. Then click “See all settings”.
 
@@ -27,14 +28,7 @@
 
 5. Click “Save Changes” button on the website bottom
 
-### Set up your email signature
 
 ### Set up your QQ mail signature
 
 <!-- http link aliases -->
-[image_1]: https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/1.jpg
-[image_2]: https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/2.jpg
-[image_3]: https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/3.jpg
-[image_4]: https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/4.jpg
-[image_5]: https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/5.jpg
-[image_6]: https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/6.jpg
