@@ -8,12 +8,12 @@
 
 ### 1. 创建公司邮件签名
 1. 输入您的**姓名**，**职位名称**，并选择您的**公司位置**。
-<img width="50%" height="auto" src="https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/1.jpg">
+<img width="50%" height="auto" src="https://github.com/yucolab/0000-email-signature/blob/main/manual_image/Create_signature/1_Shanghai.jpg">
 <br>
 <br>
 2.点击”复制我的签名”
 <br>
-<img width="30%" height="auto" src="https://github.com/yucolab/0000-email-signature/blob/main/manual_image/HongKong/2.jpg">
+<img width="30%" height="auto" src="https://github.com/yucolab/0000-email-signature/blob/main/manual_image/Create_signature/2.jpg">
 
 ***
 
