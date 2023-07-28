@@ -1,4 +1,4 @@
-# Configuration of your YUCOLAB email signature (Hong Kong Office Guide)
+# 设置电子邮件 (上海)
 
 ## Steps
 1. 创建公司邮件签名
