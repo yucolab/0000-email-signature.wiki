@@ -1,7 +1,7 @@
 # overview
 this wiki page serve to assist the configuration of your email signature.
 
-please proceed to the instruction pages below per your email address domain : 
+please proceed to the corresponding instruction page listed below per your email address domain : 
 
 - [`@yucolab.com`][link_yucolab]
 - [`@sh.yucolab.com`][link_sh_lab]
