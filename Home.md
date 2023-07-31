@@ -1,3 +1,21 @@
 # overview
-this wiki page serve to assist the configuration of your YUCOLAB email signature.
+this wiki page serve to assist the configuration of your email signature.
 
+please proceed to the instruction pages below per your email address domain : 
+
+- [`@yucolab.com`][link_yucolab]
+- [`@sh.yucolab.com`][link_sh_lab]
+- [`@sz.yucolab.com`][link_sz_lab]
+
+or, if you know exactly the mailbox service provider, you may jump right into it here : 
+
+- [google gmail][link_gmail]
+- [tencent qqmail][link_qqmail]
+
+<!-- link aliases -->
+[link_yucolab]: https://github.com/yucolab/0000-email-signature/wiki/configure-@yucolab.com-email
+[link_sh_lab]: https://github.com/yucolab/0000-email-signature/wiki/configure-@sh.yucolab.com-email
+[link_sz_lab]: https://github.com/yucolab/0000-email-signature/wiki/configure-@sz.yucolab.com-email
+
+[link_gmail]: https://github.com/yucolab/0000-email-signature/wiki/configure-gmail-mailboxes
+[link_qqmail]: https://github.com/yucolab/0000-email-signature/wiki/configure-qqmail-mailboxes
