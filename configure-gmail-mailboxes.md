@@ -14,7 +14,7 @@ this page describe the procedures to configure your email signature in gmail.
 
 1. sign in to [gmail](https://mail.google.com)
    - make sure it is your YUCOLAB mailbox, in case you have other google accounts signed-in via the same browser ;  
-2. Click the settings button on the right top corner. Then click “See all settings”.\
+2. Click the settings button on the right top corner. Then click “See all settings”.
 3. On the settings page select **General > Signature**. Then click “Create new“ and name the new signature.
 4. Paste (Ctrl + V) the signature. And set the “signature defaults” to your new signature.
 5. Click “Save Changes” button on the website bottom
