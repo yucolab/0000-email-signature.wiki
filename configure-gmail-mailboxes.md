@@ -8,7 +8,8 @@ this page describe the procedures to configure your email signature in gmail.
 
 1. Go to the [email signature website](https://dynamic-logo.als.yucolab.com/signature/)
 2. Create the signature by input your **name**, **job title** and **select your company location**
-3. Click “Copy my signature” button
+3. Choose your office location as "Hong Kong"
+4. Click “Copy my signature” button
 
 ## configure the mailbox
 
