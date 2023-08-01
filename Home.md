@@ -18,4 +18,4 @@ or, if you know exactly the mailbox service provider, you may jump right into it
 [link_sz_lab]: https://github.com/yucolab/0000-email-signature/wiki/configure-@sz.yucolab.com-email
 
 [link_gmail]: https://github.com/yucolab/0000-email-signature/wiki/configure-gmail-mailboxes
-[link_qqmail]: https://github.com/yucolab/0000-email-signature/wiki/configure-qqmail-mailboxes
+[link_qqmail]: https://github.com/yucolab/0000-email-signature/wiki/%E8%AE%BE%E7%BD%AEQQ%E9%82%AE%E4%BB%B6%E7%AD%BE%E5%90%8D
