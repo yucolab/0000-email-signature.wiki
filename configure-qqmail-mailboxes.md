@@ -1,22 +1,23 @@
-content in cn here
+# 概要
 
-# overview
+本文档提供了设置电子邮件签名的步骤
 
-this page describe the procedures to configure your email signature in qqmail.
+# 步骤
 
-# procedures
+## 创建公司邮件签名
 
-## prepare the email signature
+1. 前往[签名档制作網站](https://dynamic-logo.als.yucolab.com/signature/)
+2. 输入您的**姓名**，**职位名称**，并选择您的**公司位置**。
+3. 点击”复制我的签名”
 
-1. sign in to the portal
-1. create the signature
-1. copy the signature
+## 设置公司邮件签名
 
-## configure the mailbox
+1. 登录您的 [yucolab 电子邮件](https://exmail.qq.com/)。
+   - 假如你在同一浏览器登入过复数帐户，请确保登入的是YUCOLAB邮箱。
+2. 当您登录电子邮件后，请单击上方的”设置”按钮。
+3. 在设置页面上选择 常规 > 个性签名，4. 单击”添加个性签名”按钮。
+4. 将签名粘贴到您的电子邮件签名中
+5. 选择你刚才创建的签名
+6. 单击”保存”按钮
 
-1. sign in to qqmail
-   - make sure it is your YUCOLAB mailbox, in case you have other tencent accounts signed-in via the same browser ;  
-1. goto xxx
-1. paste via yyy
-1. save by zzz
-
+** 当收件人首次从发件人处收到附有图片的讯息时，收件人需单击"信任此发件人的图片"以密认显示此后该发件人传送的图片。
