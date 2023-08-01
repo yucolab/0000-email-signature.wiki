@@ -10,7 +10,7 @@ please proceed to the corresponding instruction page listed below per your email
 or, if you know exactly the mailbox service provider, you may jump right into it here : 
 
 - [google gmail][link_gmail]
-- [tencent qqmail][link_qqmail]
+- [QQ邮件][link_qqmail]
 
 <!-- link aliases -->
 [link_yucolab]: https://github.com/yucolab/0000-email-signature/wiki/configure-@yucolab.com-email
