@@ -1,4 +1,4 @@
-| [home][link_home] | [google gmail][link_gmail] | [tencent qqmail][link_qqmail] |
+| [home][link_home] | [google gmail][link_gmail] | [QQ邮件][link_qqmail] |
 
 <!-- link alias -->
 [link_home]: https://github.com/yucolab/0000-email-signature/wiki
